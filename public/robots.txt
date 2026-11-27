@@ -1,0 +1,27 @@
+# robots.txt for https://www.sumitscript.com
+# Spec: RFC 9309. Content signals: https://contentsignals.org
+
+# AI search / answer crawlers: allowed, so the site can be cited in AI answers
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# AI training crawlers: allowed to crawl (preference expressed via Content-Signal below)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: CCBot
+Allow: /
+
+# Everyone else
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /_next/
+Disallow: /api/
+
+Sitemap: https://www.sumitscript.com/sitemap.xml
